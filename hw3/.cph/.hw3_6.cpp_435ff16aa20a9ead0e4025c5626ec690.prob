@@ -1,0 +1,1 @@
+{"name":"Local: hw3_6","url":"d:\\data_structure\\hw3\\hw3_6.cpp","tests":[{"id":1729767420943,"input":"DBACEGF ABCDEFG\nBCAD CBAD\nABC CAB","output":"ACBFGED\nCDAB\nError"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\data_structure\\hw3\\hw3_6.cpp","group":"local","local":true}

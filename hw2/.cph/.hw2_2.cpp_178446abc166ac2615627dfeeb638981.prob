@@ -1,0 +1,1 @@
+{"name":"Local: hw2_2","url":"d:\\data_structure\\hw2\\hw2_2.cpp","tests":[{"id":1728404431813,"input":"(V|V)&F&(F|V)\n!V|V&V&!F&(F|V)&(!F|F|!V&V)\n(F&F|V|!V&!F&!(F|F&V))","output":"Expression 1: F\nExpression 2: V\nExpression 3: V"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\data_structure\\hw2\\hw2_2.cpp","group":"local","local":true}

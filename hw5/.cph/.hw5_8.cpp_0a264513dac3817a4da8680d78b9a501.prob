@@ -1,0 +1,1 @@
+{"name":"Local: hw5_8","url":"d:\\data_structure\\hw5\\hw5_8.cpp","tests":[{"id":1733066459372,"input":"14\npush 7\npush 12\npush 7\npush 7\npush 11\npop\npush 11\npush 17\npop\npush 17\npush 17\npop\npop\npush 11","output":"7\n11\n17\n17"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\data_structure\\hw5\\hw5_8.cpp","group":"local","local":true}
