@@ -1,1 +1,0 @@
-{"name":"Local: hw3_1","url":"d:\\data_structure\\hw3\\hw3_1.cpp","tests":[{"id":1729763926544,"input":"6\npush a\npush b\npush c\npop\npop\npush d\npop\npop\npush e\npush f\npop\npop","output":"cdbfea"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\data_structure\\hw3\\hw3_1.cpp","group":"local","local":true}

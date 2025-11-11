@@ -1,1 +1,0 @@
-{"name":"Local: hw5_4","url":"d:\\data_structure\\hw5\\hw5_4.cpp","tests":[{"id":1733065957743,"input":"2 2\na b\nc d\na d\nb c","output":"2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\data_structure\\hw5\\hw5_4.cpp","group":"local","local":true}
